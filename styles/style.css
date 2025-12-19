@@ -1,0 +1,36 @@
+/*body{
+    width: 300px;
+    height: 500px;
+}
+*{
+    background-color: #df8686;
+    color: white;
+    
+}
+p{
+    font-size: 18px;
+    color: aqua;
+}
+.img{
+    height: 200px;
+    width: 150px;
+    background-color: gray;
+    padding: 20px;
+    border: 2px solid green;
+}
+a{
+    color: rgb(158, 101, 80);
+    
+}
+a:hover{
+    color: red;
+}
+.linkedin::after{
+    color: black;
+}*/
+
+
+body
+{
+    background-color: #eee;
+}
